@@ -1,3 +1,5 @@
+// Write a Java program to find first non-repeating character in a string.
+
 import javax.swing.*;
 public class FirstNonRepeatingChar
 {
